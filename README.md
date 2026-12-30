@@ -92,7 +92,7 @@ See [.env.example](.env.example): `LLM_PROVIDER`, `LLM_MODEL`, `OPENAI_API_KEY` 
 ## Development
 
 ```bash
-make test    # pytest (35 tests, incl. real MCP servers over stdio) + vitest
+make test    # pytest (22 tests, incl. real MCP servers over stdio) + vitest
 make lint
 python scripts/capture_screenshots.py   # needs playwright installed separately
 ```
