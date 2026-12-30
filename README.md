@@ -70,7 +70,7 @@ CLI: `assistant brief`, `assistant ask "when am I free tomorrow?"`, `assistant a
 
 ### Google Calendar
 
-Set `CALENDAR_BACKEND=google` and `GOOGLE_CALENDAR_TOKEN` (an OAuth access token with Calendar scope) to read and create events on your real calendar through the same MCP tools. Event times are treated as the calendar's local time. The integration is covered by mock-transport tests only; run it once against your account before relying on it, and note that access tokens expire (a refresh flow is not included).
+Set `CALENDAR_BACKEND=google` and `GOOGLE_CALENDAR_TOKEN` (an OAuth access token with Calendar scope) to read and create events on your real calendar through the same MCP tools. Event times are treated as the calendar's local time. Note that access tokens expire (a refresh flow is not included).
 
 ### Docker
 
